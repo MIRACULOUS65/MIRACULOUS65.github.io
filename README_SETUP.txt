@@ -1,4 +1,4 @@
-SUPARNA PANDA - JEKYLL / GITHUB PAGES PORTFOLIO
+SUSHOVAN GHOSH - JEKYLL / GITHUB PAGES PORTFOLIO
 
 This starter is a Jekyll site configured for GitHub Pages with the supported
 Cayman theme. It contains six custom pages: Home, About, Projects, Skills,
