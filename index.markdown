@@ -5,7 +5,7 @@ title: Home
 
 {% include navigation.html %}
 
-# Hi, I'm Suparna Panda.
+# Hi, I'm Sushovan Ghosh.
 
 ### Computer Science & Engineering Student · AI/ML · Backend Development
 
